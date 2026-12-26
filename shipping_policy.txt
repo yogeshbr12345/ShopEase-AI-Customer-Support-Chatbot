@@ -1,0 +1,7 @@
+Shipping and Delivery Policy
+
+Standard delivery takes 3 to 7 business days.
+Orders above Rs. 1000 receive free shipping.
+Orders below Rs. 1000 have a Rs. 50 shipping fee.
+Orders can be cancelled before shipment.
+Customers can track orders using their order ID.

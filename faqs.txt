@@ -1,0 +1,37 @@
+ShopEase AI Frequently Asked Questions
+
+1. How can I create an account? Register using your email.
+2. How can I place an order? Select a product and checkout.
+3. How long does delivery take? 3 to 7 business days.
+4. Is shipping free? Yes, for orders above Rs. 1000.
+5. What is the shipping fee below Rs. 1000? Rs. 50.
+6. Can I cancel my order? Yes, before shipment.
+7. Which payment methods are accepted? UPI, debit cards, credit cards and net banking.
+8. What if payment fails? Check your bank and payment status.
+9. What if money is deducted but the order is not placed? Contact support.
+10. What if I am charged twice? Contact support for verification.
+11. What is the return period? 7 days.
+12. What if I receive a damaged product? Report within 48 hours.
+13. When will I receive my refund? 5 to 7 business days after approval.
+14. Can I exchange a product? Subject to availability.
+15. How can I track my order? Use your order ID.
+16. Can I update my delivery address? Contact support before shipment.
+17. Can I change my order? Contact support before shipment.
+18. Do products have warranties? Warranty depends on the product.
+19. How can I contact support? Email support@shopease.example.
+20. What are support hours? Monday to Saturday, 9 AM to 6 PM.
+21. Can I buy a smartphone? Yes, for Rs. 15000.
+22. What is the smartphone storage? 128GB.
+23. How much RAM does the smartphone have? 6GB.
+24. What is the laptop price? Rs. 55000.
+25. What is the laptop RAM? 16GB.
+26. What is the laptop SSD? 512GB.
+27. What is the headphone price? Rs. 1500.
+28. What is the smartwatch price? Rs. 2500.
+29. What is the backpack price? Rs. 1200.
+30. Is UPI accepted? Yes.
+31. Are debit cards accepted? Yes.
+32. Are credit cards accepted? Yes.
+33. Is net banking accepted? Yes.
+34. Can I return an eligible product? Yes, within 7 days.
+35. How can I get help? Contact customer support.

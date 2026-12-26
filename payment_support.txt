@@ -1,0 +1,7 @@
+Payment Support Policy
+
+Accepted methods include UPI, debit cards, credit cards and net banking.
+If payment fails, check your bank and payment status.
+If money is deducted but an order is not placed, contact support.
+Duplicate payments must be reported to customer support.
+Payments are processed securely.
