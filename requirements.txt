@@ -1,0 +1,7 @@
+streamlit
+numpy
+faiss-cpu
+torch
+sentence-transformers
+transformers==4.57.3
+sentencepiece
