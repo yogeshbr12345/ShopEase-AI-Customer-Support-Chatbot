@@ -146,7 +146,7 @@ def get_response(question):
         if 0 <= i < len(chunks)
     ]
 
-    context = "\\n".join(relevant_chunks)
+    context = "\n".join(relevant_chunks)
 
     prompt = f"""
 You are ShopEase AI, a customer support assistant.
