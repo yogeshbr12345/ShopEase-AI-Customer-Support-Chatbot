@@ -20,7 +20,7 @@ Technologies Used
 - Python
 - Streamlit
 - Hugging Face Transformers
-- FLAN-T5 Small
+- FLAN-T5 Small 
 - Sentence Transformers
 - FAISS
 - NumPy
